@@ -1,9 +1,9 @@
 
 <div align="center">
 
-******🚀 **[Live Demo](https://cswbyu-chillguard-demo.ms.show/)** — try CHILLGuard online******
-
 ## ******📰 News******
+
+🚀 **[Live Demo](https://cswbyu-chillguard-demo.ms.show/)** — try CHILLGuard online
 
 - ********[2026/10]** All resources released on **Hugging Face** and **ModelScope**: 3 guardrail models, the **CHILLGuardTest** benchmark (51,745 samples), and a curated 15K training subset.******
 - ********[2026/08]** Accepted to **Findings of EMNLP 2026**.******
