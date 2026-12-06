@@ -1,9 +1,16 @@
 
 <div align="center">
 
-## ******📰 News******
+# CHILLGuard: Towards Fine-Grained Chinese LLM Safety Guardrail with Scalable Data Construction and Model-aware Preference Alignment
 
-🚀 **[Live Demo](https://cswbyu-chillguard-demo.ms.show/)** — try CHILLGuard online
+[![Findings of EMNLP 2026](https://img.shields.io/badge/Findings%20of%20EMNLP%202026-b31b1b)](https://aclanthology.org/2026.findings-emnlp.1721/)
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+
+🤗 <a href="https://huggingface.co/collections/cswbyu/chillguard-6ad50b4a73e4618df64b8316"><b>Hugging Face</b></a>&nbsp; | &nbsp;📄 <a href="https://arxiv.org/abs/2606.15396"><b>arXiv</b></a>&nbsp; | &nbsp;🧪 <a href="https://huggingface.co/datasets/cswbyu/CHILLGuardTest"><b>Benchmark</b></a>&nbsp; | &nbsp;💻 <a href="https://github.com/cswbyu/CHILLGuard"><b>Code</b></a>&nbsp; | &nbsp;🧭 <a href="https://modelscope.cn/collections/cswbyu/CHILLGuard"><b>ModelScope</b></a>&nbsp; | &nbsp;🚀 <a href="https://cswbyu-chillguard-demo.ms.show/"><b>Demo</b></a>
+
+</div>
+
+## ******📰 News******
 
 - ********[2026/10]** All resources released on **Hugging Face** and **ModelScope**: 3 guardrail models, the **CHILLGuardTest** benchmark (51,745 samples), and a curated 15K training subset.******
 - ********[2026/08]** Accepted to **Findings of EMNLP 2026**.******
